@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiSkiaSharpQrCode2.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <HorizontalStackLayout>
+                <Image
+                x:Name="QRCodeImage1"
+                HeightRequest="150"
+                Aspect="AspectFit"
+                Margin="10" />
+
+                <Image
+                x:Name="QRCodeImage2"
+                HeightRequest="150"
+                Aspect="AspectFit"
+                Margin="10" />
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout>
+                <Image
+                x:Name="QRCodeImage3"
+                HeightRequest="150"
+                Aspect="AspectFit"
+                Margin="10" />
+
+                <Image
+                x:Name="QRCodeImage4"
+                HeightRequest="150"
+                Aspect="AspectFit"
+                Margin="10" />
+            </HorizontalStackLayout>
+
+            <Label
+                Text="Hello, World!"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+                Text="Welcome to &#10;.NET Multi-platform App UI"
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="Welcome to dot net Multi platform App U I" />
+
+            <Button
+                x:Name="CounterBtn"
+                Text="Click to create QR code" 
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Fill" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
